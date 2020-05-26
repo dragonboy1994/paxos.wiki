@@ -1,1 +1,0 @@
-In order to better understand the project, I am describing the flow of the code here using diagrams:
